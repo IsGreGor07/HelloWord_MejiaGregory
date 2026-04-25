@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hola Android</string>
+    <string name="btn_saludar">Saludar</string>
+    <string name="toast_msg">¡Hola desde Android!</string>
+</resources>
